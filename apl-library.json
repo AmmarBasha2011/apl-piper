@@ -1,9 +1,9 @@
 {
-  "name": "piper",
+  "name": "pypiper",
   "package": "piper",
   "version": "1.0.0",
-  "title": "مكتبة piper للغة APL",
-  "description": "مكتبة piper للغة APL. كلمات عربية للغة APL تلف حزمة pypiper.",
+  "title": "مكتبة pypiper للغة APL",
+  "description": "مكتبة pypiper للغة APL. كلمات عربية للغة APL تلف حزمة pypypiper.",
   "entry": "piper_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
