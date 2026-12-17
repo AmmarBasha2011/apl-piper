@@ -1,0 +1,20 @@
+{
+  "name": "piper",
+  "package": "piper",
+  "version": "1.0.0",
+  "title": "مكتبة piper للغة APL",
+  "description": "مكتبة piper للغة APL. كلمات عربية للغة APL تلف حزمة pypiper.",
+  "entry": "piper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piper"
+}
