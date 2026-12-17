@@ -1,11 +1,11 @@
-# مكتبة piper للغة APL
+# مكتبة pypiper للغة APL
 
-مكتبة piper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pypiper`.
+مكتبة pypiper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pypiper`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل piper
+عمار مكتبة تحميل pypiper
 ```
 
 أو من داخل مشروعك:
